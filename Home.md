@@ -23,7 +23,7 @@ One way to handle this project would be to start on the greenfield, taking ideas
 
 ## Components (is)
 
-TODO add graphic
+![HamAlert architecture](https://github.com/hamalert/brainstorming/assets/496413/e5f658da-1aa8-42a6-858d-fa5a1f0c67d5)
 
 * Backend application
     * Node.js
