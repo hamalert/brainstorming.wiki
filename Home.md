@@ -100,3 +100,7 @@ TODO add graphic
 * Telegram
 * Signal
 * other messenger apps used by hams
+
+
+## Other tasks
+* New icon?
