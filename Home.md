@@ -101,6 +101,10 @@ One way to handle this project would be to start on the greenfield, taking ideas
 * Signal
 * other messenger apps used by hams
 
+## Operations
+* Who runs the servers?
+* Status quo: single beefy DigitalOcean droplet on Linux
+* PaaS vs. running/maintaining virtual servers
 
 ## Other tasks
 * New icon?
