@@ -90,3 +90,13 @@ TODO add graphic
 * High-speed matching engine
     * Rust?
     * New algorithmic pattern to find matches faster?
+
+
+## Notification channels
+* Drop support for SMS?
+    * Requires payment per message
+    * TextAnywhere does not accept new individual customers anymore
+    * Obsolete technology
+* Telegram
+* Signal
+* other messenger apps used by hams
