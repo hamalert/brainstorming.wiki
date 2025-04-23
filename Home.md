@@ -1,5 +1,5 @@
 ## Motivation
-The current implementation of HamAlert dates back to 2017. While the technology that it uses is still supported and no imminent action is necessary, eventually some parts need to be rewritten to address scalability issues and make the user interface look and feel more like 2024. Also, currently all HamAlert development is done by HB9DQM, which is a single point of failure and limits the development speed, as he also handles user support.
+The current implementation of HamAlert dates back to 2017. While the technology that it uses is still supported and no imminent action is necessary, eventually some parts need to be rewritten to address scalability issues and make the user interface look and feel more like 2025. Also, currently all HamAlert development is done by HB9DQM, which is a single point of failure and limits the development speed, as he also handles user support.
 
 One way to handle this project would be to start on the greenfield, taking ideas and code from the current solution where appropriate, and implementing the rest from scratch using lessons learned during the past seven years.
 
@@ -33,19 +33,20 @@ One way to handle this project would be to start on the greenfield, taking ideas
         * SOTAwatch
         * PSK Reporter
         * RBN
+        * POTA
+        * WWFFwatch (GMA)
     * Reads trigger definitions from MongoDB
     * Matches spots against triggers
         * Separate process with IPC
-        * Hash table lookups with sorted set intersection
+        * Hash table lookups with Roaring Bitmaps
     * Handles rate limiting per user (duplicate spots etc.)
     * Uses Club Log to resolve DXCCs from callsigns
-    * Looks up summit, park and island names from SOTA/WWFF/IOTA lists
+    * Looks up summit, park and island names from SOTA/WWFF/POTA/IOTA lists
     * Checks callsigns on LotW and eQSL user lists
     * Looks up US states and CA provinces on government callsign lists, downloaded daily
     * Sends notifications
         * APNS
         * FCM
-        * SMS
         * Telnet
         * Threema
         * URL
@@ -89,14 +90,8 @@ One way to handle this project would be to start on the greenfield, taking ideas
     * Redis
 * High-speed matching engine
     * Rust?
-    * New algorithmic pattern to find matches faster?
-
 
 ## Notification channels
-* Drop support for SMS?
-    * Requires payment per message
-    * TextAnywhere does not accept new individual customers anymore
-    * Obsolete technology
 * Telegram
 * Signal
 * other messenger apps used by hams
