@@ -92,6 +92,7 @@ One way to handle this project would be to start on the greenfield, taking ideas
     * Rust?
 
 ## Notification channels
+* Matrix
 * Telegram
 * Signal
 * other messenger apps used by hams
